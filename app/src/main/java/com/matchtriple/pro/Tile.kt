@@ -1,7 +1,7 @@
 package com.matchtriple.pro
 
 data class Tile(
-    val emoji: String,
+    val imageRes: Int,
     val name: String,
     val id: String = System.nanoTime().toString() + Math.random().toString().takeLast(6),
     val pile: Int = 0,

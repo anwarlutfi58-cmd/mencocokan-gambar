@@ -4,15 +4,24 @@
     android:layout_height="wrap_content"
     android:padding="4dp">
 
-    <TextView
-        android:id="@+id/tileText"
+    <ImageView
+        android:id="@+id/tileImage"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="56dp"
         android:background="@drawable/bg_tile"
-        android:gravity="center"
-        android:minHeight="54dp"
-        android:textSize="@dimen/tile_text"
-        android:padding="4dp"/>
+        android:padding="6dp"
+        android:scaleType="fitCenter"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/tileQuestion"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_tile_locked"
+        android:padding="10dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/img_question"
+        android:visibility="visible" />
 
     <TextView
         android:id="@+id/stackBadge"
@@ -22,9 +31,9 @@
         android:background="@drawable/bg_slot_filled"
         android:paddingHorizontal="4dp"
         android:paddingVertical="1dp"
-        android:text="🂠 2"
+        android:text="+2"
         android:textColor="@color/text"
         android:textSize="9sp"
         android:textStyle="bold"
-        android:visibility="gone"/>
+        android:visibility="gone" />
 </FrameLayout>

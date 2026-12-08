@@ -10,7 +10,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="🧩 MatchTriple Pro"
+        android:text="MatchTriple Pro"
         android:textColor="@color/primary"
         android:textSize="32sp"
         android:textStyle="bold"
@@ -31,7 +31,7 @@
         android:layout_marginHorizontal="16dp"
         android:layout_marginBottom="10dp"
         android:background="@drawable/bg_button_primary"
-        android:text="▶️ Lanjutkan Permainan"
+        android:text="Lanjutkan Permainan"
         android:textColor="#FFFFFF"
         android:textSize="16sp"
         android:textStyle="bold"

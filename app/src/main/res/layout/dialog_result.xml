@@ -10,7 +10,7 @@
         android:id="@+id/resTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="🎉 Level Selesai!"
+        android:text="Level Selesai!"
         android:textColor="@color/primary"
         android:textSize="24sp"
         android:textStyle="bold"/>
@@ -30,7 +30,7 @@
         android:layout_height="52dp"
         android:layout_marginTop="16dp"
         android:background="@drawable/bg_button_primary"
-        android:text="▶️ Lanjutkan Bermain"
+        android:text="Lanjutkan Bermain"
         android:textColor="#FFFFFF"
         android:textStyle="bold"
         android:stateListAnimator="@null"/>
@@ -52,7 +52,7 @@
         android:layout_height="52dp"
         android:layout_marginTop="8dp"
         android:background="@drawable/bg_button_secondary"
-        android:text="🔁 Ulangi Level"
+        android:text="Ulangi Level"
         android:textColor="@color/text"
         android:textStyle="bold"
         android:stateListAnimator="@null"/>

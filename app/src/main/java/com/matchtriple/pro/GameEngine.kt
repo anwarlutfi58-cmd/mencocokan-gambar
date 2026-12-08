@@ -34,7 +34,7 @@ class GameEngine(
 
         val cards = mutableListOf<Tile>()
         for (type in usedTypes.take(triplesCount)) {
-            repeat(3) { cards.add(Tile(type.emoji, type.name)) }
+            repeat(3) { cards.add(Tile(type.imageRes, type.name)) }
         }
         cards.shuffle(Random(System.currentTimeMillis() + 11))
 
@@ -93,7 +93,7 @@ class GameEngine(
         firstOpenIdx = -1
     }
 
-    fun emojiAt(idx: Int): String? = board.getOrNull(idx)?.emoji
+    fun imageResAt(idx: Int): Int? = board.getOrNull(idx)?.imageRes
 
     fun pick(idx: Int): Tile? {
         val top = board.getOrNull(idx) ?: return null
@@ -120,21 +120,21 @@ class GameEngine(
     }
 
     fun checkMatch(): Tile? {
-        val counts = tray.groupingBy { it.emoji }.eachCount()
+        val counts = tray.groupingBy { it.imageRes }.eachCount()
         val matched = counts.entries.firstOrNull { it.value >= 3 }?.key ?: return null
 
         var removed = 0
         val newTray = mutableListOf<Tile>()
         for (t in tray) {
-            if (t.emoji == matched && removed < 3) removed++ else newTray.add(t)
+            if (t.imageRes == matched && removed < 3) removed++ else newTray.add(t)
         }
         tray.clear()
         tray.addAll(newTray)
 
-        return Tile(matched, ThemeData.get(theme).firstOrNull { it.emoji == matched }?.name ?: "")
+        return Tile(matched, ThemeData.get(theme).firstOrNull { it.imageRes == matched }?.name ?: "")
     }
 
-    fun hasMatch(): Boolean = tray.groupingBy { it.emoji }.eachCount().values.any { it >= 3 }
+    fun hasMatch(): Boolean = tray.groupingBy { it.imageRes }.eachCount().values.any { it >= 3 }
 
     fun remaining(): Int {
         val visible = board.count { it != null }

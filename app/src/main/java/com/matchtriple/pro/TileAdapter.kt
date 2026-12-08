@@ -1,9 +1,9 @@
 package com.matchtriple.pro
 
-import android.graphics.Color
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import com.matchtriple.pro.databinding.ItemTileBinding
@@ -25,34 +25,35 @@ class TileAdapter(
 
     override fun onBindViewHolder(holder: VH, position: Int) {
         val tile = tiles[position]
-        val tv: TextView = holder.binding.tileText
+        val img: ImageView = holder.binding.tileImage
+        val question: ImageView = holder.binding.tileQuestion
         val badge: TextView = holder.binding.stackBadge
 
         if (tile == null) {
-            tv.text = ""
-            tv.background = null
-            tv.setOnClickListener(null)
-            tv.isClickable = false
-            tv.alpha = 0f
+            img.visibility = View.GONE
+            question.visibility = View.GONE
             badge.visibility = View.GONE
+            holder.itemView.setOnClickListener(null)
+            holder.itemView.isClickable = false
+            holder.itemView.alpha = 0f
             holder.itemView.elevation = 0f
             return
         }
 
-        tv.alpha = 1f
-        tv.setOnClickListener { onClick(position) }
+        holder.itemView.alpha = 1f
+        holder.itemView.setOnClickListener { onClick(position) }
 
         if (tile.faceUp) {
             // Sudah dibuka: baru terlihat gambarnya.
-            tv.text = tile.emoji
-            tv.background = holder.itemView.context.getDrawable(R.drawable.bg_tile)
-            tv.setTextColor(Color.BLACK)
+            img.setImageResource(tile.imageRes)
+            img.contentDescription = tile.name
+            img.visibility = View.VISIBLE
+            question.visibility = View.GONE
             holder.itemView.elevation = 6f
         } else {
             // Masih tertutup: hanya punggung kartu, tidak ada gambar/nama.
-            tv.text = "❓"
-            tv.background = holder.itemView.context.getDrawable(R.drawable.bg_tile_locked)
-            tv.setTextColor(Color.parseColor("#243B4A"))
+            img.visibility = View.GONE
+            question.visibility = View.VISIBLE
             holder.itemView.elevation = if (tile.stackBelow > 0) 8f else 3f
         }
 

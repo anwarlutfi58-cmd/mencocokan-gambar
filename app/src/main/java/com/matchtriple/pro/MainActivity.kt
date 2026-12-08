@@ -58,13 +58,13 @@ class MainActivity : AppCompatActivity() {
 
     private fun showCategoryDialog() {
         val cats = arrayOf(
-            "🍎 Buah saja",
-            "🍞 Makanan saja",
-            "🐱 Hewan saja",
-            "🌸 Bunga & Alam",
-            "🧰 Benda",
-            "🚗 Kendaraan & Tempat",
-            "🎲 Campur Semua 600"
+            "Buah saja",
+            "Makanan saja",
+            "Hewan saja",
+            "Bunga & Alam",
+            "Benda",
+            "Kendaraan & Tempat",
+            "Campur Semua (600 gambar)"
         )
         AlertDialog.Builder(this)
             .setTitle("Pilih Kategori")

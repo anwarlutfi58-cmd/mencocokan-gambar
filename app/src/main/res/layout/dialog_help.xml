@@ -12,7 +12,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="❓ Cara Bermain"
+            android:text="Cara Bermain"
             android:textColor="@color/primary"
             android:textSize="20sp"
             android:textStyle="bold"
@@ -21,7 +21,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="1. Semua kartu di papan awalnya TERTUTUP. Tidak ada gambar yang terlihat.&#10;2. Ketuk sekali untuk membuka kartu. Baru ketahuan itu gambar apa.&#10;3. Ketuk lagi kartu yang sudah terbuka untuk memasukkannya ke kotak penampung.&#10;4. Setelah kartu atas diambil, kartu berikutnya muncul dalam keadaan tertutup lagi.&#10;5. Angka + di pojok berarti masih ada kartu tersembunyi di bawah tumpukan itu.&#10;6. Kumpulkan 3 gambar sama agar hilang dan menambah skor.&#10;7. Kalau slot penampung penuh tanpa 3 kembar, game over.&#10;&#10;Bantuan:&#10;↩️ Undo — kembalikan kartu terakhir dan tutup lagi&#10;🔀 Shuffle — acak ulang semua kartu dan tutup kembali&#10;💡 Hint — buka satu kartu tertutup secara acak"
+            android:text="1. Semua kartu di papan awalnya TERTUTUP. Tidak ada gambar yang terlihat.&#10;2. Ketuk sekali untuk membuka kartu. Baru ketahuan itu gambar apa.&#10;3. Ketuk lagi kartu yang sudah terbuka untuk memasukkannya ke kotak penampung.&#10;4. Setelah kartu atas diambil, kartu berikutnya muncul dalam keadaan tertutup lagi.&#10;5. Angka + di pojok berarti masih ada kartu tersembunyi di bawah tumpukan itu.&#10;6. Kumpulkan 3 gambar sama agar hilang dan menambah skor.&#10;7. Kalau slot penampung penuh tanpa 3 kembar, game over.&#10;&#10;Bantuan:&#10;Undo — kembalikan kartu terakhir dan tutup lagi&#10;Shuffle — acak ulang semua kartu dan tutup kembali&#10;Hint — buka satu kartu tertutup secara acak"
             android:textColor="@color/text"
             android:lineSpacingMultiplier="1.3"/>
 
